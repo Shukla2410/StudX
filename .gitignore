@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Uploaded user media
+backend/uploads/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
